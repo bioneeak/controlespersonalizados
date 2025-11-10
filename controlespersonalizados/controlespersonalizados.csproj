@@ -1,0 +1,304 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{32933233-6815-4DF5-A008-9B8E4FF858AF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>controlespersonalizados</RootNamespace>
+    <AssemblyName>controlespersonalizados</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1586.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1586.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1586.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1586.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1586.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=6.8.8.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="cadcliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cadcliente.Designer.cs">
+      <DependentUpon>cadcliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cadfunc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cadfunc.Designer.cs">
+      <DependentUpon>cadfunc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cadmarca.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cadmarca.Designer.cs">
+      <DependentUpon>cadmarca.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cadmodelo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cadmodelo.Designer.cs">
+      <DependentUpon>cadmodelo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cadproduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cadproduto.Designer.cs">
+      <DependentUpon>cadproduto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cadsetor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cadsetor.Designer.cs">
+      <DependentUpon>cadsetor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="classcliente.cs" />
+    <Compile Include="classconexao.cs" />
+    <Compile Include="classfunc.cs" />
+    <Compile Include="classmarca.cs" />
+    <Compile Include="classmodelo.cs" />
+    <Compile Include="classproduto.cs" />
+    <Compile Include="classreportvenda.cs" />
+    <Compile Include="classsetor.cs" />
+    <Compile Include="classvenda.cs" />
+    <Compile Include="classvendaproduto.cs" />
+    <Compile Include="concliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="concliente.Designer.cs">
+      <DependentUpon>concliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="confunc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="confunc.Designer.cs">
+      <DependentUpon>confunc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="conmarca.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="conmarca.Designer.cs">
+      <DependentUpon>conmarca.cs</DependentUpon>
+    </Compile>
+    <Compile Include="conmodelo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="conmodelo.Designer.cs">
+      <DependentUpon>conmodelo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="conproduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="conproduto.Designer.cs">
+      <DependentUpon>conproduto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="consetor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="consetor.Designer.cs">
+      <DependentUpon>consetor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frepproduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frepproduto.Designer.cs">
+      <DependentUpon>frepproduto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frepvendadetalhada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frepvendadetalhada.Designer.cs">
+      <DependentUpon>frepvendadetalhada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fvenda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fvenda.Designer.cs">
+      <DependentUpon>fvenda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frepcliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frepcliente.Designer.cs">
+      <DependentUpon>frepcliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frepfunc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frepfunc.Designer.cs">
+      <DependentUpon>frepfunc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="menu.Designer.cs">
+      <DependentUpon>menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="frepsetor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frepsetor.Designer.cs">
+      <DependentUpon>frepsetor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <EmbeddedResource Include="cadcliente.resx">
+      <DependentUpon>cadcliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cadfunc.resx">
+      <DependentUpon>cadfunc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cadmarca.resx">
+      <DependentUpon>cadmarca.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cadmodelo.resx">
+      <DependentUpon>cadmodelo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cadproduto.resx">
+      <DependentUpon>cadproduto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cadsetor.resx">
+      <DependentUpon>cadsetor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="concliente.resx">
+      <DependentUpon>concliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="confunc.resx">
+      <DependentUpon>confunc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="conmarca.resx">
+      <DependentUpon>conmarca.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="conmodelo.resx">
+      <DependentUpon>conmodelo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="conproduto.resx">
+      <DependentUpon>conproduto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="consetor.resx">
+      <DependentUpon>consetor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frepproduto.resx">
+      <DependentUpon>frepproduto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frepvendadetalhada.resx">
+      <DependentUpon>frepvendadetalhada.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fvenda.resx">
+      <DependentUpon>fvenda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frepcliente.resx">
+      <DependentUpon>frepcliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frepfunc.resx">
+      <DependentUpon>frepfunc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menu.resx">
+      <DependentUpon>menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="repcliente.rdlc" />
+    <EmbeddedResource Include="repfunc.rdlc" />
+    <EmbeddedResource Include="frepsetor.resx">
+      <DependentUpon>frepsetor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="repproduto.rdlc" />
+    <EmbeddedResource Include="repsetor.rdlc" />
+    <EmbeddedResource Include="repvendadetalhada.rdlc" />
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\classcliente.datasource" />
+    <None Include="Properties\DataSources\classfunc.datasource" />
+    <None Include="Properties\DataSources\classproduto.datasource" />
+    <None Include="Properties\DataSources\classreportvenda.datasource" />
+    <None Include="Properties\DataSources\classsetor.datasource" />
+    <None Include="Properties\DataSources\classvenda.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\44676_persona_3.png" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

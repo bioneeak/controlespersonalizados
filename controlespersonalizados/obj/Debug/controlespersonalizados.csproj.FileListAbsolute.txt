@@ -1,0 +1,386 @@
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe.config
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.pdb
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.xml
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.AssemblyReference.cache
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmarca.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadproduto.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.menu.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.Properties.Resources.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.GenerateResource.cache
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CoreCompileInputs.cache
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CopyComplete
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.exe
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.pdb
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmodelo.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe.config
+D:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe
+D:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.pdb
+D:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.dll
+D:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.xml
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.AssemblyReference.cache
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadcliente.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmarca.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmodelo.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadproduto.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.menu.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.Properties.Resources.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.GenerateResource.cache
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CoreCompileInputs.cache
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CopyComplete
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.exe
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.pdb
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadsetor.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.AssemblyReference.cache
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadcliente.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadfunc.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmarca.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmodelo.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadproduto.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadsetor.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.menu.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.Properties.Resources.resources
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.GenerateResource.cache
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CoreCompileInputs.cache
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.exe
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.pdb
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe.config
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.pdb
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.dll
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.xml
+C:\Users\claudio\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CopyComplete
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe.config
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.pdb
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.xml
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.AssemblyReference.cache
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadcliente.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadfunc.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmarca.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmodelo.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadproduto.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadsetor.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.menu.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.Properties.Resources.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.GenerateResource.cache
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CoreCompileInputs.cache
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CopyComplete
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.exe
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.pdb
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadcliente.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadfunc.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadsetor.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.consetor.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.confunc.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.confunc.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.consetor.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.concliente.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadfunc.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.concliente.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.confunc.resources
+D:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.consetor.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.concliente.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conmodelo.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conmarca.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conproduto.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conmarca.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conmodelo.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conproduto.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\RdlCompile.cache
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\RdlCompile.compiled
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\EnvDTE.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\stdole.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.MSXML.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepfunc.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepsetor.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\EnvDTE.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\stdole.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.MSXML.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepfunc.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepsetor.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepcliente.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\RdlCompile.cache
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\RdlCompile.compiled
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepcliente.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.fvenda.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepvendadetalhada.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepvendadetalhada.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.fvenda.resources
+C:\Users\pedro.cgpsantos\source\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepproduto.resources
+E:\repository\repos\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepproduto.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe.config
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.pdb
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.Common.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.Design.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.SqlServer.Types.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\EnvDTE.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\stdole.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.MSXML.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.xml
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.AssemblyReference.cache
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadcliente.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadfunc.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmarca.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmodelo.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadproduto.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadsetor.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.concliente.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.confunc.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conmarca.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conmodelo.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conproduto.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.consetor.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepproduto.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepvendadetalhada.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.fvenda.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepcliente.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepfunc.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.menu.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.Properties.Resources.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepsetor.resources
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.GenerateResource.cache
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\RdlCompile.cache
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\RdlCompile.compiled
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CoreCompileInputs.cache
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CopyComplete
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.exe
+T:\Cursos Tecnicos\9900224586_TECNICO_EM_INFORMATICA_44_T261023\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.pdb
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe.config
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.exe
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\controlespersonalizados.pdb
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\EnvDTE.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\Microsoft.MSXML.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\MySql.Data.xml
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.AssemblyReference.cache
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.exe.config
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadcliente.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadfunc.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmarca.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadmodelo.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadproduto.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.cadsetor.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.concliente.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.confunc.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conmarca.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conmodelo.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.conproduto.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.consetor.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepproduto.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepvendadetalhada.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.fvenda.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepcliente.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepfunc.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.menu.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.Properties.Resources.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.frepsetor.resources
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.GenerateResource.cache
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.csproj.CoreCompileInputs.cache
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controle.18A7D6E0.Up2Date
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.exe
+D:\Claudio\Documents\05 - SENAC\05 - RENATA\programação\Teste Sistema Apresentação\claudio\controlespersonalizados\controlespersonalizados\obj\Debug\controlespersonalizados.pdb
